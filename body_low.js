@@ -4,14 +4,14 @@ document.write('<div style="text-align:center;display:block;max-width:729px;heig
 
 // Script iklan utama
 atOptions = {
-    'key': '7b5af7dc0ad614081f71d61b12b5b532',
+    'key': 'd5b6d713d25fab2d9135ded82ba30279',
     'format': 'iframe',
     'height': 90,
     'width': 728,
     'params': {}
 };
 
-document.write('<scr' + 'ipt type="text/javascript" src="https://bicea.org/22/7b5af7dc0ad614081f71d61b12b5b532"></scr' + 'ipt>');
+document.write('<scr' + 'ipt type="text/javascript" src="https://bicea.org/22/d5b6d713d25fab2d9135ded82ba30279"></scr' + 'ipt>');
 
 // Batas Iklan
 document.write('</div>');
