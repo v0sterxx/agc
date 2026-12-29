@@ -24,7 +24,7 @@ document.write('</div>');
 {
     const shownKey = "popunder_shown";
     const visitKey = "popunder_first_visit";
-    const delay = 20000;
+    const delay = 30000;
 
     if (!localStorage.getItem(shownKey)) {
 
