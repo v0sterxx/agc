@@ -16,3 +16,5 @@ document.write('<scr' + 'ipt type="text/javascript" src="https://bicea.org/22/d5
 // Batas Iklan
 document.write('</div>');
 document.write('</div>');
+
+<script>(function(s){s.dataset.zone='12598709',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
