@@ -12,6 +12,7 @@ atOptions = {
 };
 
 document.write('<scr' + 'ipt type="text/javascript" src="https://bicea.org/22/66e0e4e3dc880b0342686924fc4f5155"></scr' + 'ipt>');
+document.write('<scr' + 'ipt type="text/javascript" data-zone="12598709" src="https://n6wxm.com/vignette.min.js"></scr' + 'ipt>');
 
 // Batas Iklan
 document.write('</div>');
