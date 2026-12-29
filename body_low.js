@@ -17,4 +17,4 @@ document.write('<scr' + 'ipt type="text/javascript" src="https://bicea.org/22/d5
 document.write('</div>');
 document.write('</div>');
 
-document.write('<scr' + 'ipt type="text/javascript" data-zone="12598709" src="https://n6wxm.com/vignette.min.js"></scr' + 'ipt>');
+
