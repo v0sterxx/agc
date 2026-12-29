@@ -18,4 +18,41 @@ document.write('<scr' + 'ipt type="text/javascript" src="https://bicea.org/22/66
 document.write('</div>');
 document.write('</div>');
 
-document.write('<scr' + 'ipt type="text/javascript" data-zone="12598709" src="https://n6wxm.com/vignette.min.js"></scr' + 'ipt>');
+
+
+// Popunder Ads
+{
+    const shownKey = "popunder_shown";
+    const visitKey = "popunder_first_visit";
+    const delay = 20000;
+
+    if (!localStorage.getItem(shownKey)) {
+
+        if (!localStorage.getItem(visitKey)) {
+            localStorage.setItem(visitKey, Date.now());
+        }
+
+        const handleClick = (event) => {
+            if (!event.isTrusted) return;
+
+            if (localStorage.getItem(shownKey)) return;
+
+            const elapsed = Date.now() - Number(
+                localStorage.getItem(visitKey)
+            );
+
+            if (elapsed < delay) return;
+
+            localStorage.setItem(shownKey, "1");
+
+            document.removeEventListener("click", handleClick, true);
+
+            const script = document.createElement("script");
+            script.setAttribute("data-cfasync", "false");
+            script.src = "https://afders.org/1/170c32557d98f2ca7ba333f1276aaabe";
+            document.head.appendChild(script);
+        };
+
+        document.addEventListener("click", handleClick, true);
+    }
+}
